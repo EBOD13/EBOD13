@@ -1,22 +1,33 @@
 # Daniel Esambu
 
-I built a C++17 engine at Cisco that reconstructs ASIC provisioning state
-from Silicon One SDK API traces — cutting lifecycle reconstruction from
-1.41 s to 16 ms (86×) by replacing per-object rescanning with indexed
-lookup that stays flat as object count grows.
+Software engineer and M.S. Computer Science candidate at the University of
+Oklahoma (expected May 2027), actively seeking a full-time software engineer
+or software developer role. I build reliable, performance-sensitive software
+and am especially interested in C++, low-latency systems, networking, embedded
+systems, system design, optimization, and AI.
 
-Now I'm finishing my M.S. in Computer Science at the University of Oklahoma
-(Expected May 2027), alongside a B.S. in Computer Science and B.A. in
-Mathematics. I build software that needs to be both fast and trustworthy.
+Alongside my M.S., I hold a B.S. in Computer Science and a B.A. in Mathematics
+from the University of Oklahoma. I am currently building low-latency C++
+projects and deepening my systems-design and performance-engineering skills,
+while staying open to new technical domains and challenging problems.
 
-## What I work with
+## Technical focus
 
-**Systems:** C/C++17, POSIX mmap, algorithm design, performance benchmarking  
-**Backend:** Python, FastAPI, Supabase, PostgreSQL, TypeScript  
-**Security:** JWT/MFA auth, row-level security, PII sanitization  
-**Hardware-adjacent:** Verilog (HDL), ASIC provisioning, Computer Architecture  
+- **C++ & performance systems:** C++20, low-latency design, concurrent data
+  structures, memory ordering, POSIX mmap, algorithm design, and latency profiling
+- **Systems & networking:** system design, networking, embedded systems, computer
+  architecture, and Verilog (HDL)
+- **Backend & AI:** Python, FastAPI, TypeScript, PostgreSQL, Supabase, and
+  AI-powered application development
+- **Security:** JWT/MFA authentication, row-level security, and PII sanitization
 
 ## Selected work
+
+**[Leka](https://github.com/EBOD13/leka)** — C++20 low-latency limit order
+book and price-time-priority matching engine with no hot-path allocation, a
+wait-free SPSC handoff between feed and matching threads, percentile-based
+latency profiling, and replay validation against Nasdaq TotalView-ITCH 5.0
+market data.
 
 **[Fortuna](https://github.com/EBOD13/fortuna-showcase)** — AI personal finance
 app with privacy-by-design architecture: JWT/MFA, row-level security, PII
